@@ -1,0 +1,98 @@
+     body {
+         display: flex;
+         justify-content: center;
+         align-items: center;
+         min-height: 100vh;
+         background-color: black;
+         margin: 0;
+         flex-direction: column;
+         row-gap: 1rem;
+     }
+
+     .pad {
+         color: white;
+         margin-bottom: 78px;
+     }
+
+     .pad h1 {
+        color: white;
+        margin-left: 200px;
+     }
+
+     #txt {
+        height: 100px;
+        width: 600px;
+         
+     }
+
+     .keyboard {
+         background-color: #f9f9f9;
+         border-radius: 12px;
+         padding: 20px;
+         box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+         width: 800px;
+         backdrop-filter: blur(10px);
+         background-color: rgba(249, 249, 249, 0.8);
+         border: 1px solid rgba(255, 255, 255, 0.2);
+
+     }
+
+     .keyboard-row {
+         display: flex;
+         justify-content: center;
+         margin-bottom: 10px;
+         justify-content: space-around;
+     }
+
+     .key {
+         background-color: white;
+         border: 1px solid white;
+         border-radius: 6px;
+         padding: 15px 20px;
+         margin: 0 4px;
+         font-size: 16px;
+         cursor: pointer;
+         box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+         box-shadow: 0 2px 4px white(0, 0, 0, 0.05);
+         user-select: none;
+         position: relative;
+         overflow: hidden;
+     }
+
+     .key-space {
+         width: 300px;
+     }
+
+     .key-enter {
+         padding: 15px 30px;
+     }
+
+     .key-shift {
+         padding: 15px 40px;
+     }
+
+     .key-tab {
+         padding: 15px 30px;
+     }
+
+     .key-caps {
+         padding: 15px 30px;
+     }
+
+     .key-backspace {
+         padding: 15px 30px;
+     }
+
+     .key-special {
+         background-color: #e5e5e5;
+     }
+
+     .key-functional {
+         background-color: #e5e5e5;
+         font-size: 14px;
+     }
+
+     .key-highlight {
+         background-color: #0078d7;
+         color: black;
+     }
